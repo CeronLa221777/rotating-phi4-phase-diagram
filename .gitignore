@@ -29,3 +29,5 @@ phase_diagram_engine
 .DS_Store
 Thumbs.db
 .vscode/
+*.png
+graficas_QFT/
