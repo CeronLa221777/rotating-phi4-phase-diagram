@@ -1,0 +1,31 @@
+# ==========================================
+# Datos, gráficas y documentos (raíz y todas las subcarpetas)
+# ==========================================
+*.pdf
+*.csv
+
+# Carpeta de resultados generada por tu código QFT (incluye R1.00, R2.00, etc.)
+resultados_QFT/
+
+# ==========================================
+# Ignorar TODAS las subcarpetas del repositorio (opcional)
+# ==========================================
+# Descomenta la siguiente línea SOLO si todo tu código (.cpp/.hpp) vive en la raíz
+# y no quieres subir ninguna subcarpeta (ni src/, ni docs/, etc.):
+# */
+
+# ==========================================
+# Compilados y archivos temporales de C++
+# ==========================================
+*.o
+*.obj
+*.out
+*.exe
+build/
+phase_diagram_engine_convergence
+phase_diagram_engine
+
+# Basura del sistema / editores
+.DS_Store
+Thumbs.db
+.vscode/
